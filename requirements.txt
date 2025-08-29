@@ -1,0 +1,8 @@
+streamlit
+pypdf2
+pytesseract
+pillow
+pdf2image
+requests
+python-dotenv
+pymupdf
